@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Ho so yeu cau bo sung</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/base.css">
+    <link rel="stylesheet" href="assets/css/layout.css">
+    <link rel="stylesheet" href="assets/css/sidebar.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+</head>
+
+<body>
+    <div class="app">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sb-wrapper">
+
+                <!-- Header: logo + icon -->
+                <div class="sb-header">
+                    <img src="assets/images/f88.svg" class="f88" alt="">
+                    <img src="assets/images/PILOT.svg" class="pilot" alt="">
+                    <img src="assets/images/bagach.svg" class="bagach" alt="">
+                </div>
+                <div class="sb-create">
+                    <button class="sb-create-btn">
+                        <img src="assets/images/icon-create.svg" class="sb-create-icon" alt="">
+                        <img src="assets/images/sb-create-icon-hover.svg" class="sb-create-icon-hover" alt="">
+                        <span class="sb-create-text">Tạo hợp đồng mới</span>
+                    </button>
+                </div>
+                <div class="cuon">
+                    <!-- Menu -->
+                    <div class="sb-menu">
+
+                        <div class="sb-menu-title"> MENU VER.2</div>
+
+                        <ul class="sb-menu-list">
+                            <li class="sb-menu-item ">
+                                <div class="sb-menu-parent">
+                                    <span class="sb-menu-icon">
+                                        <img src="assets/images/icon-qlkh.svg" class="icon-qlkh" alt="">
+                                        <img src="assets/images/icon-qlkh-hover.svg" class="icon-qlkh-hover" alt="">
+                                    </span>
+                                    <span class="sb-menu-text">Quản lý khách hàng</span>
+                                </div>
+                            </li>
+
+                            <li class="sb-menu-item ">
+                                <div class="sb-menu-parent">
+                                    <span class="sb-menu-icon">
+                                        <img src="assets/images/icon-hsdt.svg" class="icon-qlkh" alt="">
+                                        <img src="assets/images/icon-hsdt-hover.svg" class="icon-hsdt-hover" alt="">
+                                    </span>
+                                    <span class="sb-menu-text">Hồ sơ đối tác</span>
+                                </div>
+                            </li>
+
+                            <li class="sb-menu-item ">
+                                <div class="sb-menu-parent">
+                                    <span class="sb-menu-icon">
+                                        <img src="assets/images/icon-hscpd.svg" class="icon-qlkh" alt="">
+                                        <img src="assets/images/icon-hscpd-hover.svg" class="icon-hscpd-hover" alt="">
+                                    </span>
+                                    <span class="sb-menu-text">Hồ sơ chờ phê duyệt</span>
+                                </div>
+                            </li>
+                            <li class="sb-menu-item has-submenu ">
+                                <div class="sb-menu-parent" onclick="toggleSubmenu(this)">
+                                    <span class="sb-menu-icon">
+                                        <img src="assets/images/icon-qlhdv.svg" class="icon-qlkh" alt="">
+                                        <img src="assets/images/icon-qlhdv-hover.svg" class="icon-qlhdv-hover" alt="">
+                                    </span>
+                                    <span class="sb-menu-text">Quản lý hợp đồng vay</span>
+                                </div>
+                                <ul class="sb-submenu">
+                                    <li class="sb-submenu-item">
+                                        <a href="#">Hợp đồng cầm cố</a>
+                                    </li>
+                                    <li class="sb-submenu-item">
+                                        <a href="#">Giấy nhận nợ(new)</a>
+                                    </li>
+                                    <li class="sb-submenu-item">
+                                        <a href="#">Hồ sơ tư vấn bán</a>
+                                    </li>
+                                    <li class="sb-submenu-item">
+                                        <a href="#">Hồ sơ đối tác</a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li class="sb-menu-item has-submenu">
+                                <div class="sb-menu-parent" onclick="toggleSubmenu(this)">
+                                    <span class="sb-menu-icon">
+                                        <img src="assets/images/icon-hscxl.svg" class="icon-qlkh" alt="">
+                                        <img src="assets/images/icon-hscxl-hover.svg" class="icon-hscxl-hover" alt="">
+                                    </span>
+                                    <span class="sb-menu-text">Hồ sơ chờ xử lý</span>
+                                </div>
+                                <ul class="sb-submenu">
+                                    <li class="sb-submenu-item">
+                                        <a href="#">Chờ hoàn tất</a>
+                                    </li>
+                                    <li class="sb-submenu-item">
+                                        <a href="#">Yêu cầu bổ sung(new)</a>
+                                    </li>
+                                    <li class="sb-submenu-item">
+                                        <a href="#">Đang tư vấn(appform)</a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li class="sb-menu-item ">
+                                <div class="sb-menu-parent">
+                                    <span class="sb-menu-icon">
+                                        <img src="assets/images/icon-tvlg.svg" class="icon-qlkh" alt="">
+                                        <img src="assets/images/icon-tvlg-hover.svg" class="icon-tvlg-hover" alt="">
+                                    </span>
+                                    <span class="sb-menu-text-wrap">
+                                        <span class="sb-menu-text">Trở về link gốc</span>
+                                        <span class="sb-menu-subtext">giaodich.f88.vn</span>
+                                    </span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <!-- Menu cũ -->
+                    <div class="sb-menu-old">
+                        <div class="sb-menu-title">MENU CŨ</div>
+
+                        <li class="sb-menu-item " href="#">
+                            <div class="sb-menu-parent">
+                                <span class="sb-menu-icon">
+                                    <img src="assets/images/icon-thd.svg" class="icon-thd" alt="">
+                                    <img src="assets/images/icon-thd-hover.svg" class="icon-thd-hover" alt="">
+                                </span>
+                                <span class="sb-menu-text">Tạo hợp đồng</span>
+                            </div>
+                        </li>
+
+                        <li class="sb-menu-item has-submenu" href="#">
+                            <div class="sb-menu-parent" onclick="toggleSubmenu(this)">
+                                <span class="sb-menu-icon">
+                                    <img src="assets/images/icon-qlhd.svg" class="icon-qlhd" alt="">
+                                    <img src="assets/images/icon-qlhd-hover.svg" class="icon-qlhd-hover" alt="">
+                                </span>
+                                <span class="sb-menu-text">Quản lý hợp đồng</span>
+                            </div>
+                            <ul class="sb-submenu">
+                                <li class="sb-submenu-item">
+                                    <a href="#">Tất cả hợp đồng</a>
+                                </li>
+                                <li class="sb-submenu-item">
+                                    <a href="#">Hồ sơ đang xử lý</a>
+                                </li>
+                                <li class="sb-submenu-item">
+                                    <a href="#">Hợp đồng với đối tác</a>
+                                </li>
+                                <li class="sb-submenu-item">
+                                    <a href="#">Hợp đòng đang chờ duyệt</a>
+                                </li>
+                                <li class="sb-submenu-item">
+                                    <a href="#">Hợp đồng từ kênh telesale</a>
+                                </li>
+                                <li class="sb-submenu-item">
+                                    <a href="#">Nhật kí khách hàng</a>
+                                </li>
+                                <li class="sb-submenu-item">
+                                    <a href="#">Giao dịch chi chuyển khoản</a>
+                                </li>
+                                <li class="sb-submenu-item">
+                                    <a href="#">Giao dịch thu hộ qua đối tác</a>
+                                </li>
+                                <li class="sb-submenu-item">
+                                    <a href="#">Tra soát giao dịch</a>
+                                </li>
+                                <li class="sb-submenu-item">
+                                    <a href="#">Miễn giảm lãi, phí</a>
+                                </li>
+                                <li class="sb-submenu-item">
+                                    <a href="#">Hoàn tất hợp đồng sau vay</a>
+                                </li>
+                            </ul>
+                        </li>
+                    </div>
+                </div>
+
+            </div>
+        </aside>
+
+        <!-- Main content -->
+        <div class="main-content">
+
+            <!-- Header trang -->
+            <header class="page-header">
+                <!-- Bên trái -->
+                <div class="page-header-left">
+                    <!-- <span class="icon-home"> -->
+                    <img src="assets/images/icon-home.svg" alt="">
+                    <!-- </span> -->
+                    <div class="page-header-left2">
+                        <!-- <span class="muiten"> -->
+                        <img src="assets/images/muiten.svg" alt="">
+                        <!-- </span> -->
+
+                        <span class="header-text">Hồ sơ yêu cầu bổ sung</span>
+                    </div>
+                </div>
+                <!-- Bên phải -->
+                <div class="page-header-right">
+                    <div class="icon-thongbao">
+
+                        <img src="assets/images/thongbao.svg" alt="">
+                    </div>
+                    <div class="gapavt">
+                        <div class="icon-avata">
+                            <img src="assets/images/icon-avatar.svg" alt="">
+                        </div>
+                        <div class="taikhoan">
+                            <div class="tentaikhoan">Nguyễn Huy Cường</div>
+                            <div class="vaitro">
+                                <span class="vaitro1">Chuyên viên kinh doanh</span>
+                                <span class="icon-muitenxuong"><img src="assets/images/muitenxuong.svg" alt=""></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </header>
+            <div class="navigation">
+                <div class="vongtron" >
+                    <img src="assets/images/icon-muitenvao.svg" class="muitenvao" alt="">
+                </div>
+                <h1 class="title-text">Hồ sơ yêu cầu bổ sung</h1>
+            </div>
+            <!-- Bộ lọc tìm kiếm -->
+            <div class="filter">
+                <div class="filter-item">
+                    <label class="filter-lable">Trạng thái hồ sơ</label>
+                    <select class="filter-select">
+                        <option class="filter-select-text">Tất cả các trạng thái</option>
+                        <img src="assets/images/muitenxuong.svg" alt="">
+                    </select>
+                    <div class="filter-note">Thông tin bắt buộc</div>
+                </div>
+                <div class="filter-item">
+                    <label class="filter-lable">Tìm hợp đồng</label>
+                    <input class="filter-input" type="text" placeholder="Mã HĐ,tên KH,mã KH,SDT...">
+
+                </div>
+                <div class="filter-item">
+                    <label class="filter-lable">Kênh kinh doanh</label>
+                    <select class="filter-select">
+                        <option class="filter-select-text">1 kênh đã chọn</option>
+                    </select>
+                    <div class="filter-note">Thông tin bắt buộc</div>
+                </div>
+                <div class="filter-item">
+                    <label class="filter-lable">Shop</label>
+                    <select class="filter-select">
+                        <option class="filter-select-text">Chọn shop</option>
+                    </select>
+                    <div class="filter-note">Thông tin bắt buộc</div>
+                </div>
+                <div class="filter-item">
+                    <label class="filter-lable">Đối tác</label>
+                    <select class="filter-select">
+                        <option class="filter-select-text">Chọn đối tác</option>
+                    </select>
+                    <div class="filter-note">Thông tin bắt buộc</div>
+                </div>
+                <div class="filter-function">
+                     <img src="assets/images/icon-loc.svg" class="icon-loc" alt=""> 
+                     
+                    <button class="filter-btn">
+                        <img class="icon-search" src="assets/images/icon-search.svg" alt="">
+                        <span class="text-search"> Tìm</span>
+
+                    </button>
+                </div>
+
+
+            </div>
+
+            <!-- Bảng dữ liệu -->
+            <div class="table">
+                <!-- Header -->
+                <div class="table-header">
+                    <div>STT</div>
+                    <div>Mã hợp đồng</div>
+                    <div>Thông tin tài sản</div>
+                    <div>Biển số</div>
+                    <div>Khách hàng</div>
+                    <div>Nguồn</div>
+                    <div>Trạng thái hợp đồng</div>
+                    <div>Chức năng</div>
+                </div>
+                <div class="table-cuon">
+                    <!-- Body -->
+                    <div class="table-body">
+                        <div class=" table-row">
+                            <div class="row-main">
+                                <div class="stt-text">1</div>
+                                <div class="mahd-text">HSHM/240102/CIMB0291</div>
+                                <div class="info">
+                                    <img src="assets/images/icon-xemay.svg" class="icon-xemay" alt="">
+                                    <div class="ttts-text">
+                                        Xe máy HONDA AirBlade 150 ABS<br>
+                                        (phom 2020) 2020
+                                    </div>
+                                </div>
+                                <div class="bienso-text">29G1-888.88</div>
+                                <div class="customer">
+                                    <img src="assets/images/Avatar nữ.svg" alt="">
+                                    <span class="tenkh-text"> Trần Thị Quỳnh</span>
+                                </div>
+                                <div class="nguon-text">CIMB</div>
+                                <div class="trangthai">
+                                    <img src="assets/images/icon-daucham.svg" class="icon-daucham" alt="">
+                                    <div class="trangthai-text">Đã phê duyệt</div>
+                                </div>
+                                <button class="btn-chitiet">
+                                    <img src="assets/images/icon-chitiet.svg" class="icon-chitiet" alt="">
+                                    <div class="chitiet-text">Chi tiết</div>
+                                </button>
+                            </div>
+                            <div class="gnn-container">
+                                <div class="row-detail">
+                                    <div class="detail-tiltle">Thông tin giấy nhận nợ</div>
+                
+                                    <div class="detail-box">
+                
+                                        <div class="detail-item-logo">
+                                            <img src="assets/images/icon-thongtinnhanno.svg" class="icon-ttnn" alt="">
+                                            <div class="detail-value">CIMB/31195433/01</div>
+                                        </div>
+                                        <div class="detail-item">
+                                            <div class="product-name">KHCN_F88_XM_CONGNHAN</div>
+                                            <div class="detail-value1">Sản phẩm cho vay cầm cố xe máy</div>
+                                        </div>
+                                        <div class="detail-item">
+                                            <div class="product-name">Số tiền ghi nợ:</div>
+                                            <div class="detail-value">1.905.000.000Đ</div>
+                                        </div>
+                                        <div class="detail-item">
+                                            <div class="detail-item-pad">
+                                                <div class="product-name">Số tiền thực nhận:</div>
+                                                <div class="detail-value">1.805.000.000Đ</div>
+                                            </div>
+                                        </div>
+                
+                                        <div class="detail-item">
+                                            <div class="detail-item-kyhan">
+                                                <div class="product-name">Kỳ hạn:</div>
+                                                <div class="detail-value1">12 tháng</div>
+                                            </div>
+                                        </div>
+                                        <div class="detail-item">
+                                            <div class="detail-item-status">
+                                                <div class="trangthai">
+                                                    <img src="assets/images/icon-daucham.svg" class="icon-daucham" alt="">
+                                                    <div class="trangthai-text">Đã phê duyệt</div>
+                                                </div>
+                                                <div class="trangthai">
+                                                    <img src="assets/images/icon-daucham.svg" class="icon-daucham" alt="">
+                                                    <div class="trangthai-text">Đang vay</div>
+                                                </div>
+                                                <div class="trangthai">
+                                                    <div class="trangthai-text1">Giải ngân 1 phần</div>
+                                                </div>
+                                            </div>
+                
+                                        </div>
+                                        <div class="btn-chitiet">
+                                            <div class="btn-detail">
+                                                <button class="btn-chitiet">
+                                                    <img src="assets/images/icon-chitiet.svg" class="icon-chitiet" alt="">
+                                                    <div class="chitiet-text">Chi tiết</div>
+                                                </button>
+                                                <button class="btn-chitiet">
+                                                    <img src="assets/images/icon-bosung.svg" class="icon-chitiet" alt="">
+                                                    <div class="chitiet-text">Bổ sung</div>
+                                                </button>
+                                            </div>
+                                        </div>
+                
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="table-body">
+                        <div class=" table-row">
+                            <div class="row-main">
+                                <div class="stt-text">2</div>
+                                <div class="mahd-text">HSHM/240102/CIMB0291</div>
+                                <div class="info">
+                                    <img src="assets/images/icon-xemay.svg" class="icon-xemay" alt="">
+                                    <div class="ttts-text">
+                                        Xe máy HONDA AirBlade 150 ABS<br>
+                                        (phom 2020) 2020
+                                    </div>
+                                </div>
+                                <div class="bienso-text">29G1-888.88</div>
+                                <div class="customer">
+                                    <img src="assets/images/Avatar nữ.svg" alt="">
+                                    <span class="tenkh-text"> Trần Thị Quỳnh</span>
+                                </div>
+                                <div class="nguon-text">CIMB</div>
+                                <div class="trangthai">
+                                    <img src="assets/images/icon-daucham.svg" class="icon-daucham" alt="">
+                                    <div class="trangthai-text">Đã phê duyệt</div>
+                                </div>
+                                <button class="btn-chitiet">
+                                    <img src="assets/images/icon-chitiet.svg" class="icon-chitiet" alt="">
+                                    <div class="chitiet-text">Chi tiết</div>
+                                </button>
+                            </div>
+                            <div class="gnn-container">
+                                <div class="row-detail">
+                                    <div class="detail-tiltle">Thông tin giấy nhận nợ</div>
+                
+                                    <div class="detail-box">
+                                        <div class="detail-item-logo">
+                                            <img src="assets/images/icon-thongtinnhanno.svg" class="icon-ttnn" alt="">
+                                            <div class="detail-value">CIMB/31195433/01</div>
+                                        </div>
+                                        <div class="detail-item">
+                                            <div class="product-name">KHCN_F88_XM_CONGNHAN</div>
+                                            <div class="detail-value1">Sản phẩm cho vay cầm cố xe máy</div>
+                                        </div>
+                                        <div class="detail-item">
+                                            <div class="product-name">Số tiền ghi nợ:</div>
+                                            <div class="detail-value">1.905.000.000Đ</div>
+                                        </div>
+                                        <div class="detail-item">
+                                            <div class="detail-item-pad">
+                                                <div class="product-name">Số tiền thực nhận:</div>
+                                                <div class="detail-value">1.805.000.000Đ</div>
+                                            </div>
+                                        </div>
+                                        <div class="detail-item">
+                                            <div class="detail-item-kyhan">
+                                                <div class="product-name">Kỳ hạn:</div>
+                                                <div class="detail-value1">12 tháng</div>
+                                            </div>
+                                        </div>
+                                        <div class="detail-item">
+                                            <div class="detail-item-status">
+                                                <div class="trangthai">
+                                                    <img src="assets/images/icon-daucham.svg" class="icon-daucham" alt="">
+                                                    <div class="trangthai-text">Đã phê duyệt</div>
+                                                </div>
+                                                <div class="trangthai">
+                                                    <img src="assets/images/icon-daucham.svg" class="icon-daucham" alt="">
+                                                    <div class="trangthai-text">Đang vay</div>
+                                                </div>
+                                                <div class="trangthai">
+                                                    <div class="trangthai-text1">Giải ngân 1 phần</div>
+                                                </div>
+                                            </div>
+                
+                                        </div>
+                                        <div class="btn-chitiet">
+                                            <div class="btn-detail">
+                                                <button class="btn-chitiet">
+                                                    <img src="assets/images/icon-chitiet.svg" class="icon-chitiet" alt="">
+                                                    <div class="chitiet-text">Chi tiết</div>
+                                                </button>
+                                                <button class="btn-chitiet">
+                                                    <img src="assets/images/icon-bosung.svg" class="icon-chitiet" alt="">
+                                                    <div class="chitiet-text">Bổ sung</div>
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="table-body">
+                        <div class=" table-row">
+                            <div class="row-main">
+                                <div class="stt-text">3</div>
+                                <div class="mahd-text">HSHM/240102/CIMB0291</div>
+                                <div class="info">
+                                    <img src="assets/images/icon-xemay.svg" class="icon-xemay" alt="">
+                                    <div class="ttts-text">
+                                        Xe máy HONDA AirBlade 150 ABS<br>
+                                        (phom 2020) 2020
+                                    </div>
+                                </div>
+                                <div class="bienso-text">29G1-888.88</div>
+                                <div class="customer">
+                                    <img src="assets/images/Avatar nữ.svg" alt="">
+                                    <span class="tenkh-text"> Trần Thị Quỳnh</span>
+                                </div>
+                                <div class="nguon-text">CIMB</div>
+                                <div class="trangthai">
+                                    <img src="assets/images/icon-daucham.svg" class="icon-daucham" alt="">
+                                    <div class="trangthai-text">Đã phê duyệt</div>
+                                </div>
+                                <button class="btn-chitiet">
+                                    <img src="assets/images/icon-chitiet.svg" class="icon-chitiet" alt="">
+                                    <div class="chitiet-text">Chi tiết</div>
+                                </button>
+                            </div>
+                            <div class="gnn-container">
+                                <div class="row-detail">
+                                    <div class="detail-tiltle">Thông tin giấy nhận nợ</div>
+                
+                                    <div class="detail-box">
+                                        <div class="detail-item-logo">
+                                            <img src="assets/images/icon-thongtinnhanno.svg" class="icon-ttnn" alt="">
+                                            <div class="detail-value">CIMB/31195433/01</div>
+                                        </div>
+                                        <div class="detail-item">
+                                            <div class="product-name">KHCN_F88_XM_CONGNHAN</div>
+                                            <div class="detail-value1">Sản phẩm cho vay cầm cố xe máy</div>
+                                        </div>
+                                        <div class="detail-item">
+                                            <div class="product-name">Số tiền ghi nợ:</div>
+                                            <div class="detail-value">1.905.000.000Đ</div>
+                                        </div>
+                                        <div class="detail-item">
+                                            <div class="detail-item-pad">
+                                                <div class="product-name">Số tiền thực nhận:</div>
+                                                <div class="detail-value">1.805.000.000Đ</div>
+                                            </div>
+                                        </div>
+                                        <div class="detail-item">
+                                            <div class="detail-item-kyhan">
+                                                <div class="product-name">Kỳ hạn:</div>
+                                                <div class="detail-value1">12 tháng</div>
+                                            </div>
+                                        </div>
+                                        <div class="detail-item">
+                                            <div class="detail-item-status">
+                                                <div class="trangthai">
+                                                    <img src="assets/images/icon-daucham.svg" class="icon-daucham" alt="">
+                                                    <div class="trangthai-text">Đã phê duyệt</div>
+                                                </div>
+                                                <div class="trangthai">
+                                                    <img src="assets/images/icon-daucham.svg" class="icon-daucham" alt="">
+                                                    <div class="trangthai-text">Đang vay</div>
+                                                </div>
+                                                <div class="trangthai">
+                                                    <div class="trangthai-text1">Giải ngân 1 phần</div>
+                                                </div>
+                                            </div>
+                
+                                        </div>
+                                        <div class="btn-chitiet">
+                                            <div class="btn-detail">
+                                                <button class="btn-chitiet">
+                                                    <img src="assets/images/icon-chitiet.svg" class="icon-chitiet" alt="">
+                                                    <div class="chitiet-text">Chi tiết</div>
+                                                </button>
+                                                <button class="btn-chitiet">
+                                                    <img src="assets/images/icon-bosung.svg" class="icon-chitiet" alt="">
+                                                    <div class="chitiet-text">Bổ sung</div>
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="table-body">
+                        <div class=" table-row">
+                            <div class="row-main">
+                                <div class="stt-text">4</div>
+                                <div class="mahd-text">HSHM/240102/CIMB0291</div>
+                                <div class="info">
+                                    <img src="assets/images/icon-xemay.svg" class="icon-xemay" alt="">
+                                    <div class="ttts-text">
+                                        Xe máy HONDA AirBlade 150 ABS<br>
+                                        (phom 2020) 2020
+                                    </div>
+                                </div>
+                                <div class="bienso-text">29G1-888.88</div>
+                                <div class="customer">
+                                    <img src="assets/images/Avatar nữ.svg" alt="">
+                                    <span class="tenkh-text"> Trần Thị Quỳnh</span>
+                                </div>
+                                <div class="nguon-text">CIMB</div>
+                                <div class="trangthai">
+                                    <img src="assets/images/icon-daucham.svg" class="icon-daucham" alt="">
+                                    <div class="trangthai-text">Đã phê duyệt</div>
+                                </div>
+                                <button class="btn-chitiet">
+                                    <img src="assets/images/icon-chitiet.svg" class="icon-chitiet" alt="">
+                                    <div class="chitiet-text">Chi tiết</div>
+                                </button>
+                            </div>
+                            <div class="gnn-container">
+                                <div class="row-detail">
+                                    <div class="detail-tiltle">Thông tin giấy nhận nợ</div>
+                
+                                    <div class="detail-box">
+                                        <div class="detail-item-logo">
+                                            <img src="assets/images/icon-thongtinnhanno.svg" class="icon-ttnn" alt="">
+                                            <div class="detail-value">CIMB/31195433/01</div>
+                                        </div>
+                                        <div class="detail-item">
+                                            <div class="product-name">KHCN_F88_XM_CONGNHAN</div>
+                                            <div class="detail-value1">Sản phẩm cho vay cầm cố xe máy</div>
+                                        </div>
+                                        <div class="detail-item">
+                                            <div class="product-name">Số tiền ghi nợ:</div>
+                                            <div class="detail-value">1.905.000.000Đ</div>
+                                        </div>
+                                        <div class="detail-item">
+                                            <div class="detail-item-pad">
+                                                <div class="product-name">Số tiền thực nhận:</div>
+                                                <div class="detail-value">1.805.000.000Đ</div>
+                                            </div>
+                                        </div>
+                                        <div class="detail-item">
+                                            <div class="detail-item-kyhan">
+                                                <div class="product-name">Kỳ hạn:</div>
+                                                <div class="detail-value1">12 tháng</div>
+                                            </div>
+                                        </div>
+                                        <div class="detail-item">
+                                            <div class="detail-item-status">
+                                                <div class="trangthai">
+                                                    <img src="assets/images/icon-daucham.svg" class="icon-daucham" alt="">
+                                                    <div class="trangthai-text">Đã phê duyệt</div>
+                                                </div>
+                                                <div class="trangthai">
+                                                    <img src="assets/images/icon-daucham.svg" class="icon-daucham" alt="">
+                                                    <div class="trangthai-text">Đang vay</div>
+                                                </div>
+                                                <div class="trangthai">
+                                                    <div class="trangthai-text1">Giải ngân 1 phần</div>
+                                                </div>
+                                            </div>
+                
+                                        </div>
+                                        <div class="btn-chitiet">
+                                            <div class="btn-detail">
+                                                <button class="btn-chitiet">
+                                                    <img src="assets/images/icon-chitiet.svg" class="icon-chitiet" alt="">
+                                                    <div class="chitiet-text">Chi tiết</div>
+                                                </button>
+                                                <button class="btn-chitiet">
+                                                    <img src="assets/images/icon-bosung.svg" class="icon-chitiet" alt="">
+                                                    <div class="chitiet-text">Bổ sung</div>
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="table-body">
+                        <div class=" table-row">
+                            <div class="row-main">
+                                <div class="stt-text">5</div>
+                                <div class="mahd-text">HSHM/240102/CIMB0291</div>
+                                <div class="info">
+                                    <img src="assets/images/icon-xemay.svg" class="icon-xemay" alt="">
+                                    <div class="ttts-text">
+                                        Xe máy HONDA AirBlade 150 ABS<br>
+                                        (phom 2020) 2020
+                                    </div>
+                                </div>
+                                <div class="bienso-text">29G1-888.88</div>
+                                <div class="customer">
+                                    <img src="assets/images/Avatar nữ.svg" alt="">
+                                    <span class="tenkh-text"> Trần Thị Quỳnh</span>
+                                </div>
+                                <div class="nguon-text">CIMB</div>
+                                <div class="trangthai">
+                                    <img src="assets/images/icon-daucham.svg" class="icon-daucham" alt="">
+                                    <div class="trangthai-text">Đã phê duyệt</div>
+                                </div>
+                                <button class="btn-chitiet">
+                                    <img src="assets/images/icon-chitiet.svg" class="icon-chitiet" alt="">
+                                    <div class="chitiet-text">Chi tiết</div>
+                                </button>
+                            </div>
+                            <div class="gnn-container">
+                                <div class="row-detail">
+                                    <div class="detail-tiltle">Thông tin giấy nhận nợ</div>
+                
+                                    <div class="detail-box">
+                                        <div class="detail-item-logo">
+                                            <img src="assets/images/icon-thongtinnhanno.svg" class="icon-ttnn" alt="">
+                                            <div class="detail-value">CIMB/31195433/01</div>
+                                        </div>
+                                        <div class="detail-item">
+                                            <div class="product-name">KHCN_F88_XM_CONGNHAN</div>
+                                            <div class="detail-value1">Sản phẩm cho vay cầm cố xe máy</div>
+                                        </div>
+                                        <div class="detail-item">
+                                            <div class="product-name">Số tiền ghi nợ:</div>
+                                            <div class="detail-value">1.905.000.000Đ</div>
+                                        </div>
+                                        <div class="detail-item">
+                                            <div class="detail-item-pad">
+                                                <div class="product-name">Số tiền thực nhận:</div>
+                                                <div class="detail-value">1.805.000.000Đ</div>
+                                            </div>
+                                        </div>
+                                        <div class="detail-item">
+                                            <div class="detail-item-kyhan">
+                                                <div class="product-name">Kỳ hạn:</div>
+                                                <div class="detail-value1">12 tháng</div>
+                                            </div>
+                                        </div>
+                                        <div class="detail-item">
+                                            <div class="detail-item-status">
+                                                <div class="trangthai">
+                                                    <img src="assets/images/icon-daucham.svg" class="icon-daucham" alt="">
+                                                    <div class="trangthai-text">Đã phê duyệt</div>
+                                                </div>
+                                                <div class="trangthai">
+                                                    <img src="assets/images/icon-daucham.svg" class="icon-daucham" alt="">
+                                                    <div class="trangthai-text">Đang vay</div>
+                                                </div>
+                                                <div class="trangthai">
+                                                    <div class="trangthai-text1">Giải ngân 1 phần</div>
+                                                </div>
+                                            </div>
+                
+                                        </div>
+                                        <div class="btn-chitiet">
+                                            <div class="btn-detail">
+                                                <button class="btn-chitiet">
+                                                    <img src="assets/images/icon-chitiet.svg" class="icon-chitiet" alt="">
+                                                    <div class="chitiet-text">Chi tiết</div>
+                                                </button>
+                                                <button class="btn-chitiet">
+                                                    <img src="assets/images/icon-bosung.svg" class="icon-chitiet" alt="">
+                                                    <div class="chitiet-text">Bổ sung</div>
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            <div class="footer">
+                <div class="footer-left">
+                    <div class="footer-left-text">Tổng số lượng :</div>
+                    <div class="footer-left-value">8.993</div>
+                </div>
+                <div class="footer-right">
+                    <div class="footer-right-text">
+                        <div class="btn-text1">Trang</div>
+                        <div class="btn-text2">1</div>
+                        <div class="btn-text3">/ 50</div>
+                    </div>
+                    <button class="btn-footer">
+                        <div class="btn-footer1">Trang tiếp</div>
+                        <img src="assets/images/icon-footer.svg" class="icon-footer" alt="">
+                    </button>
+                </div>
+            </div>
+        </div>
+
+</body>
+<script>
+    function toggleSubmenu(el) {
+        const menuItem = el.parentElement;
+        menuItem.classList.toggle('open');
+    }
+</script>
+
+</html>
